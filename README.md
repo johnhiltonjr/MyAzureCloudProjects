@@ -1,5 +1,32 @@
+# Azure Security Engineering Foundations
 
-<h1>Hi, I'm John! , <a href="https://www.linkedin.com/in/johnhilton1/">Cybersecurity Professional</a>
+**John Hilton Jr.** | [LinkedIn](https://www.linkedin.com/in/johnhilton1/)
+
+## Portfolio Alignment
+
+This repository documents my foundational Azure security
+engineering projects and technical development.
+
+It supports the Cloud Security Architecture & Engineering
+pillar of my Enterprise Security Architecture Portfolio.
+
+### Foundational Capabilities
+
+- Identity and access security
+- Azure network security
+- Compute and storage protection
+- Infrastructure as Code
+- Security monitoring and governance
+
+These historical learning projects provide the engineering
+foundation for my current enterprise cloud security
+architecture work.
+
+### Related Projects
+
+- [Enterprise Security Architecture Portfolio](https://github.com/johnhiltonjr/cloud-security-architecture-portfolio)
+- [Cloud Governance & Platform Security](https://github.com/johnhiltonjr/Cloud-Guardrails-Lab)
+- [Cloud Security Automation Engineering](https://github.com/johnhiltonjr/cloud-security-python-journey)
 
 <h2> Azure Cloud Projects:</h2>
 
